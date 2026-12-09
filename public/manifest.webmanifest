@@ -1,0 +1,16 @@
+{
+  "name": "Dream ICT – සිහින වලට ICT",
+  "short_name": "Dream ICT",
+  "description": "Gamified ICT quizzes for Grades 6–11 in Sinhala & English medium.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0B1B4D",
+  "theme_color": "#0B1B4D",
+  "icons": [
+    { "src": "/img/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/img/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/img/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

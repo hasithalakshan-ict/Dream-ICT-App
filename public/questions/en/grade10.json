@@ -1,0 +1,1508 @@
+{
+ "grade": 10,
+ "lessons": [
+  {
+   "id": "g10l1",
+   "emoji": "📡",
+   "title": "Information and Communication Technology",
+   "questions": [
+    [
+     "Raw facts, numbers, words or symbols that have no meaning on their own are…",
+     "Data",
+     "Information",
+     "Knowledge",
+     "Wisdom",
+     "Data becomes information after processing."
+    ],
+    [
+     "Processed data that is meaningful and useful for decision making is…",
+     "Information",
+     "Data",
+     "Input",
+     "Hardware",
+     "Information is the output of processing data."
+    ],
+    [
+     "A collection of components working together to achieve a common goal is a…",
+     "System",
+     "Database",
+     "Network",
+     "Program",
+     "Examples: the human body, a school, a computer system."
+    ],
+    [
+     "Which is a characteristic of quality information?",
+     "Accuracy",
+     "Being very old",
+     "Being incomplete",
+     "Being expensive to read",
+     "Quality information is accurate, timely, complete, relevant and reliable."
+    ],
+    [
+     "Information that is available when needed is said to be…",
+     "Timely",
+     "Outdated",
+     "Irrelevant",
+     "Inaccurate",
+     "Late information is less useful for decisions."
+    ],
+    [
+     "Which is a use of ICT in environmental protection?",
+     "Early warning systems for tsunamis, floods and cyclones",
+     "Cutting down forests faster",
+     "Printing more paper notices",
+     "Burning fuel for online meetings",
+     "ICT sends early warnings for disasters such as tsunamis, floods, earthquakes and cyclones, which helps save lives."
+    ],
+    [
+     "Using ICT for government services is called…",
+     "e-Government",
+     "e-Commerce",
+     "e-Learning",
+     "e-Health",
+     "Example: online services through gov.lk portals."
+    ],
+    [
+     "Which is an application of ICT in agriculture?",
+     "Using sensors and drones to monitor crops",
+     "Ploughing with buffaloes only",
+     "Hand watering only",
+     "Manual weeding only",
+     "ICT helps with weather forecasting, crop monitoring and automated irrigation."
+    ],
+    [
+     "Which is an application of ICT in the fishing industry?",
+     "GPS to locate fishing areas and navigate",
+     "Using wooden rafts only",
+     "Hand nets only",
+     "Sails only",
+     "GPS, fish finders and weather info help fishermen."
+    ],
+    [
+     "Which is an application of ICT in health?",
+     "Telemedicine (consulting doctors remotely)",
+     "Only paper records",
+     "Herbal medicine only",
+     "Manual blood testing only",
+     "ICT enables telemedicine, digital records and modern diagnostic equipment."
+    ],
+    [
+     "Which is a demerit of ICT?",
+     "Health problems from excessive use",
+     "Faster communication",
+     "Easy access to information",
+     "Better education",
+     "Overuse can cause eye strain, back pain and addiction."
+    ],
+    [
+     "Which is a use of ICT in national security?",
+     "Satellites, drones, radar and CCTV to detect threats",
+     "Sending soldiers letters by post only",
+     "Removing all computers from the army",
+     "Using paper maps only",
+     "Satellites, drones, radar systems and CCTV networks are used to watch for attacks and identify threats."
+    ],
+    [
+     "Who is known as the 'Father of the Computer'?",
+     "Charles Babbage",
+     "Blaise Pascal",
+     "Herman Hollerith",
+     "John von Neumann",
+     "Babbage designed the Analytical Engine."
+    ],
+    [
+     "Who improved Pascal's machine so it could also multiply and divide?",
+     "Gottfried Wilhelm von Leibniz",
+     "Charles Babbage",
+     "Joseph Jacquard",
+     "Howard Aiken",
+     "In 1674 Leibniz improved Pascal's Adding Machine so it could multiply and divide too."
+    ],
+    [
+     "Who invented the Pascaline, a mechanical calculator?",
+     "Blaise Pascal",
+     "Charles Babbage",
+     "Ada Lovelace",
+     "Alan Turing",
+     "The Pascaline could add and subtract."
+    ],
+    [
+     "Who is considered the first computer programmer?",
+     "Ada Lovelace",
+     "Charles Babbage",
+     "Bill Gates",
+     "Steve Jobs",
+     "Ada Lovelace wrote algorithms for Babbage's Analytical Engine."
+    ],
+    [
+     "In Quantum Technology, a qubit can…",
+     "Represent several states at the same time",
+     "Store only 0",
+     "Store only 1",
+     "Only work as a punch card",
+     "A normal computer uses two states (0 or 1). A quantum bit (qubit) can represent several states simultaneously."
+    ],
+    [
+     "First generation computers mainly used…",
+     "Vacuum tubes",
+     "Transistors",
+     "Integrated circuits",
+     "ULSI chips",
+     "1st generation: vacuum tubes (e.g. ENIAC), 2nd: transistors, 3rd: ICs, 4th: VLSI/microprocessors, 5th: ULSI."
+    ],
+    [
+     "Which statement about data and information is correct?",
+     "Information of one person can be data to another",
+     "Data is always meaningful",
+     "Information is never processed",
+     "They are always the same",
+     "Output information can be used as input data for another process."
+    ],
+    [
+     "How has ICT changed media and communication?",
+     "Social media allows two-way communication with the audience",
+     "News can no longer be shared",
+     "Only printed newspapers exist now",
+     "Audiences cannot comment on content",
+     "Platforms like Facebook, YouTube and TikTok let viewers comment, share and respond instantly – two-way communication."
+    ]
+   ]
+  },
+  {
+   "id": "g10l2",
+   "emoji": "🖥️",
+   "title": "Fundamentals of a Computer System",
+   "questions": [
+    [
+     "Computers classified by technology are…",
+     "Analog, digital and hybrid",
+     "Big, medium and small",
+     "Old, new and modern",
+     "Fast, slow and medium",
+     "Classification by technology."
+    ],
+    [
+     "Which computer works with continuously changing data (e.g. speedometer)?",
+     "Analog computer",
+     "Digital computer",
+     "Hybrid computer",
+     "Supercomputer",
+     "Analog computers measure continuous quantities."
+    ],
+    [
+     "Which topology connects several star topologies to a bus backbone cable?",
+     "Tree topology",
+     "Ring topology",
+     "Mesh topology",
+     "Point-to-point",
+     "Tree topology combines features of bus and star – several stars are connected to a bus backbone."
+    ],
+    [
+     "The most powerful and fastest type of computer is a…",
+     "Supercomputer",
+     "Mainframe",
+     "Microcomputer",
+     "Laptop",
+     "Supercomputers are used for weather forecasting and scientific research."
+    ],
+    [
+     "Large computers used by banks and big organizations to process huge amounts of data are…",
+     "Mainframe computers",
+     "Microcomputers",
+     "Tablets",
+     "Smartphones",
+     "Mainframes support many users at once."
+    ],
+    [
+     "The smallest network that connects devices within about 1–10 metres is a…",
+     "PAN (Personal Area Network)",
+     "LAN",
+     "MAN",
+     "WAN",
+     "A PAN connects phones, laptops, earphones and printers within a few metres using Bluetooth, Wi-Fi, infrared or USB."
+    ],
+    [
+     "Which network uses Bluetooth to connect a phone to wireless earphones?",
+     "PAN",
+     "WAN",
+     "MAN",
+     "Internet backbone",
+     "Connecting personal devices over a very short range (e.g. Bluetooth earphones) is a Personal Area Network."
+    ],
+    [
+     "Which USB connector is oval-shaped and can be plugged in either direction?",
+     "USB Type-C",
+     "USB Type-A",
+     "USB Type-B",
+     "PS/2",
+     "USB Type-C is the newest oval connector, reversible, used for fast charging and high-speed data in phones and laptops."
+    ],
+    [
+     "Which square-shaped USB connector is widely used for printers and external hard disks?",
+     "USB Type-B",
+     "USB Type-C",
+     "USB Type-A",
+     "HDMI",
+     "USB Type-B has a square shape and is common on printers and external hard disks."
+    ],
+    [
+     "Which memory is volatile?",
+     "RAM",
+     "ROM",
+     "Hard disk",
+     "Flash memory",
+     "RAM loses its content when power is off."
+    ],
+    [
+     "Which memory stores the startup instructions (BIOS) and is non-volatile?",
+     "ROM",
+     "RAM",
+     "Cache",
+     "Register",
+     "ROM keeps its content without power."
+    ],
+    [
+     "Which memory is between the CPU and RAM to speed up processing?",
+     "Cache memory",
+     "Hard disk",
+     "ROM",
+     "DVD",
+     "Cache stores frequently used data for fast access."
+    ],
+    [
+     "Arrange from FASTEST to slowest:",
+     "Registers → Cache → RAM → Hard disk",
+     "Hard disk → RAM → Cache → Registers",
+     "RAM → Registers → Hard disk → Cache",
+     "Cache → Hard disk → Registers → RAM",
+     "Registers are the fastest; secondary storage is the slowest."
+    ],
+    [
+     "Which data transmission mode allows data flow in ONE direction only?",
+     "Simplex",
+     "Half duplex",
+     "Full duplex",
+     "Multiplex",
+     "Example: radio or TV broadcasting."
+    ],
+    [
+     "Which mode allows two-way communication but only one direction at a time?",
+     "Half duplex",
+     "Simplex",
+     "Full duplex",
+     "Broadcast",
+     "Example: walkie-talkie."
+    ],
+    [
+     "Which mode allows two-way communication at the same time?",
+     "Full duplex",
+     "Half duplex",
+     "Simplex",
+     "Unicast",
+     "Example: telephone conversation."
+    ],
+    [
+     "A network covering a small area like a building is a…",
+     "LAN",
+     "WAN",
+     "MAN",
+     "PAN only",
+     "LAN = Local Area Network."
+    ],
+    [
+     "A network spread across countries or continents is a…",
+     "WAN",
+     "LAN",
+     "PAN",
+     "MAN",
+     "WAN = Wide Area Network. The internet is the largest WAN."
+    ],
+    [
+     "In which topology are all devices connected to a central device?",
+     "Star topology",
+     "Bus topology",
+     "Ring topology",
+     "Mesh topology",
+     "If the central switch fails, the network fails."
+    ],
+    [
+     "In which topology are all devices connected to a single main cable?",
+     "Bus topology",
+     "Star topology",
+     "Ring topology",
+     "Tree topology",
+     "A break in the backbone cable affects the whole network."
+    ]
+   ]
+  },
+  {
+   "id": "g10l3",
+   "emoji": "🔟",
+   "title": "Data Representation Methods",
+   "questions": [
+    [
+     "BCD is commonly used in…",
+     "Digital clocks, calculators and money calculations",
+     "Storing photographs",
+     "Representing Sinhala letters",
+     "Playing music files",
+     "BCD converts each decimal digit separately into 4 bits, so it is easy to display digits and avoids rounding errors."
+    ],
+    [
+     "When one memory cell can store multiple values at the same time (multi-state representation), the unit is called a…",
+     "Qubit (Quantum bit)",
+     "Nibble",
+     "Byte",
+     "Pixel",
+     "Binary representation has evolved into multi-state representation (Quantum Computing). Such a memory unit is a qubit."
+    ],
+    [
+     "According to the textbook, after Unicode version 17.0.0 the total number of characters is…",
+     "159,801",
+     "128",
+     "256",
+     "65,536",
+     "Unicode 17.0.0 added 4,803 new characters, bringing the total to 159,801."
+    ],
+    [
+     "Convert 25₁₀ to binary.",
+     "11001",
+     "10011",
+     "11010",
+     "10101",
+     "16 + 8 + 1 = 25 → 11001."
+    ],
+    [
+     "Convert 1010₂ to decimal.",
+     "10",
+     "5",
+     "12",
+     "8",
+     "8 + 0 + 2 + 0 = 10."
+    ],
+    [
+     "Convert 65₁₀ to octal.",
+     "101₈",
+     "81₈",
+     "65₈",
+     "110₈",
+     "65 ÷ 8 = 8 r1, 8 ÷ 8 = 1 r0, 1 ÷ 8 = 0 r1 → 101₈."
+    ],
+    [
+     "Convert 255₁₀ to hexadecimal.",
+     "FF",
+     "EE",
+     "F0",
+     "100",
+     "255 = 15×16 + 15 → FF."
+    ],
+    [
+     "Convert 2A₁₆ to decimal.",
+     "42",
+     "32",
+     "40",
+     "26",
+     "2×16 + 10 = 42."
+    ],
+    [
+     "The colour #871F78 has a Red value of 87₁₆. What is it in decimal?",
+     "135",
+     "87",
+     "120",
+     "31",
+     "87₁₆ = (8×16) + 7 = 128 + 7 = 135."
+    ],
+    [
+     "Convert 110101₂ to octal.",
+     "65₈",
+     "53₈",
+     "35₈",
+     "56₈",
+     "Group in threes from the right: 110 101 → 6 5."
+    ],
+    [
+     "Convert 11011110₂ to hexadecimal.",
+     "DE",
+     "ED",
+     "CE",
+     "DF",
+     "Group in fours: 1101 1110 → D E."
+    ],
+    [
+     "What is 37₁₀ in BCD?",
+     "0011 0111",
+     "100101",
+     "0111 0011",
+     "0010 0101",
+     "Convert each digit separately: 3 = 0011, 7 = 0111, so 37 = 0011 0111."
+    ],
+    [
+     "Convert A5₁₆ to binary.",
+     "10100101",
+     "10100110",
+     "01011010",
+     "10010101",
+     "A = 1010, 5 = 0101."
+    ],
+    [
+     "In the binary number 10110, the Most Significant Bit (MSB) is…",
+     "The leftmost 1",
+     "The rightmost 0",
+     "The middle bit",
+     "The sum of bits",
+     "MSB has the highest place value (leftmost)."
+    ],
+    [
+     "How many bits are there in a byte?",
+     "8",
+     "4",
+     "16",
+     "1024",
+     "1 byte = 8 bits."
+    ],
+    [
+     "How many bits are in a nibble?",
+     "4",
+     "8",
+     "2",
+     "16",
+     "A nibble is half a byte."
+    ],
+    [
+     "1 Kilobyte (KB) equals…",
+     "1024 bytes",
+     "1000 bits",
+     "1024 bits",
+     "100 bytes",
+     "In computing, 1 KB = 2¹⁰ = 1024 bytes."
+    ],
+    [
+     "Which coding system represents each decimal digit with 4 bits?",
+     "BCD",
+     "ASCII",
+     "Unicode",
+     "EBCDIC",
+     "Binary Coded Decimal: 9 → 1001."
+    ],
+    [
+     "Which coding system can represent Sinhala, Tamil and almost all world languages?",
+     "Unicode",
+     "ASCII",
+     "BCD",
+     "EBCDIC",
+     "Unicode supports characters from many languages."
+    ],
+    [
+     "Standard ASCII uses ___ bits to represent a character.",
+     "7",
+     "4",
+     "16",
+     "32",
+     "Standard ASCII has 128 characters (2⁷)."
+    ]
+   ]
+  },
+  {
+   "id": "g10l4",
+   "emoji": "⚡",
+   "title": "Logic Gates with Boolean Functions",
+   "questions": [
+    [
+     "The Boolean expression for an AND gate with inputs A and B is…",
+     "A.B",
+     "A+B",
+     "NOT A",
+     "A⊕B",
+     "AND is written as A.B."
+    ],
+    [
+     "The Boolean expression for an OR gate with inputs A and B is…",
+     "A+B",
+     "A.B",
+     "NOT A . NOT B",
+     "A . NOT B",
+     "OR is written as A+B."
+    ],
+    [
+     "A NOT gate is also called an…",
+     "Inverter",
+     "Amplifier",
+     "Adder",
+     "Encoder",
+     "It inverts the input."
+    ],
+    [
+     "A NAND gate is equal to…",
+     "An AND gate followed by a NOT gate",
+     "An OR gate followed by a NOT gate",
+     "Two NOT gates",
+     "An AND gate only",
+     "NAND = NOT AND."
+    ],
+    [
+     "A NOR gate is equal to…",
+     "An OR gate followed by a NOT gate",
+     "An AND gate followed by a NOT gate",
+     "Two OR gates",
+     "A NOT gate only",
+     "NOR = NOT OR."
+    ],
+    [
+     "NAND gate: A = 1, B = 1. Output = ?",
+     "0",
+     "1",
+     "2",
+     "11",
+     "AND gives 1, then NOT makes it 0."
+    ],
+    [
+     "NAND gate: A = 0, B = 1. Output = ?",
+     "1",
+     "0",
+     "2",
+     "Unknown",
+     "AND gives 0, then NOT gives 1."
+    ],
+    [
+     "NOR gate: A = 0, B = 0. Output = ?",
+     "1",
+     "0",
+     "2",
+     "00",
+     "OR gives 0, NOT gives 1."
+    ],
+    [
+     "NOR gate: A = 1, B = 0. Output = ?",
+     "0",
+     "1",
+     "10",
+     "2",
+     "OR gives 1, NOT gives 0."
+    ],
+    [
+     "Which gate's output is 1 ONLY when all inputs are 0?",
+     "NOR",
+     "NAND",
+     "AND",
+     "OR",
+     "NOR is 1 only for 0,0."
+    ],
+    [
+     "Which gate's output is 0 ONLY when all inputs are 1?",
+     "NAND",
+     "NOR",
+     "OR",
+     "AND",
+     "NAND is 0 only for 1,1."
+    ],
+    [
+     "A gate opens when (registered vehicle AND car pass) OR manual switch. If A=0, B=1, C=1, the gate…",
+     "Opens (output 1)",
+     "Stays closed (output 0)",
+     "Opens only if A=1",
+     "Cannot be decided",
+     "Q = (A.B) + C = (0.1) + 1 = 0 + 1 = 1. The manual switch alone opens the gate."
+    ],
+    [
+     "A door unlocks only when the key is used AND the fingerprint is recognised. Which gate is used?",
+     "AND gate",
+     "OR gate",
+     "NOT gate",
+     "NOR gate",
+     "Both conditions must be true, so an AND gate is used."
+    ],
+    [
+     "Which gates are called UNIVERSAL gates?",
+     "NAND and NOR",
+     "AND and OR",
+     "NOT and OR",
+     "AND and NOT",
+     "Any logic circuit can be built using only NAND or only NOR gates."
+    ],
+    [
+     "How many rows does the truth table of a 3-input gate have?",
+     "8",
+     "3",
+     "6",
+     "4",
+     "2³ = 8 combinations."
+    ],
+    [
+     "What is the output of (A + B).C when A = 1, B = 0, C = 1?",
+     "1",
+     "0",
+     "2",
+     "Undefined",
+     "(1 + 0) = 1, then 1.1 = 1."
+    ],
+    [
+     "A lamp turns on when its switch is on OR a sensor detects movement. Which gate is used?",
+     "OR gate",
+     "AND gate",
+     "NAND gate",
+     "NOT gate",
+     "Either condition being true is enough, so an OR gate is used."
+    ],
+    [
+     "A machine alarm rings when heat (A) AND speed (B) are high AND it is NOT under maintenance (C). The expression is…",
+     "Q = A.B.C̅",
+     "Q = A + B + C",
+     "Q = (A+B).C",
+     "Q = A̅.B̅.C",
+     "Heat AND speed AND NOT maintenance → Q = A.B.C̅ (C is inverted with a NOT gate)."
+    ],
+    [
+     "A burglar alarm that sounds when the door OR the window opens uses an…",
+     "OR gate",
+     "AND gate",
+     "NOT gate",
+     "NAND gate",
+     "Either input triggers the alarm."
+    ],
+    [
+     "A machine that starts only when BOTH safety switches are pressed uses an…",
+     "AND gate",
+     "OR gate",
+     "NOT gate",
+     "NOR gate",
+     "Both conditions must be true."
+    ]
+   ]
+  },
+  {
+   "id": "g10l5",
+   "emoji": "🪟",
+   "title": "Operating Systems",
+   "questions": [
+    [
+     "Software is mainly classified into…",
+     "System software and application software",
+     "Free and paid only",
+     "Games and tools only",
+     "Hardware and firmware",
+     "System software runs the computer; application software does user tasks."
+    ],
+    [
+     "Booting instructions stored in the ROM are called…",
+     "Firmware",
+     "Liveware",
+     "Hardware",
+     "Application software",
+     "Hardware can be touched, firmware = booting instructions in ROM, software = programs, liveware = the users."
+    ],
+    [
+     "Which is a UTILITY program?",
+     "Disk defragmenter",
+     "MS PowerPoint",
+     "Paint",
+     "VLC player",
+     "Utilities like antivirus, disk cleanup and defragmenter maintain the computer."
+    ],
+    [
+     "Which is an open source operating system?",
+     "Linux",
+     "Windows",
+     "macOS",
+     "iOS",
+     "Linux source code is freely available."
+    ],
+    [
+     "Which is an example of a single-user operating system?",
+     "MS-DOS",
+     "Windows Server",
+     "Linux server",
+     "A mainframe OS",
+     "A single-user OS serves one person at a time. The textbook example is MS-DOS."
+    ],
+    [
+     "An OS that allows many users to use the system at the same time is…",
+     "Multi-user",
+     "Single-user",
+     "Single-task",
+     "Embedded",
+     "Servers often use multi-user operating systems."
+    ],
+    [
+     "Real-time operating systems are mostly used in…",
+     "Automatically controlled machines like ATMs and calculators",
+     "Word processing",
+     "Playing music",
+     "Designing posters",
+     "RTOS give output without noticeable delay and are designed for particular devices – e.g. ATM machines and calculators."
+    ],
+    [
+     "Running several programs at the same time is called…",
+     "Multitasking",
+     "Multi-user",
+     "Formatting",
+     "Booting",
+     "Example: listening to music while typing a document."
+    ],
+    [
+     "Starting a computer and loading the OS into memory is called…",
+     "Booting",
+     "Formatting",
+     "Defragmenting",
+     "Compiling",
+     "Booting loads the OS from storage into RAM."
+    ],
+    [
+     "When a computer is switched on, which program in the ROM BIOS checks the hardware first?",
+     "POST (Power-On Self-Test)",
+     "Task Manager",
+     "Disk defragmenter",
+     "Antivirus",
+     "The BIOS performs the POST, then loads the Bootstrap Loader, which loads the OS into RAM."
+    ],
+    [
+     "Which interface uses icons, windows and menus?",
+     "GUI",
+     "CLI",
+     "API",
+     "BIOS",
+     "GUI = Graphical User Interface."
+    ],
+    [
+     "Which is a service of an operating system?",
+     "Memory management",
+     "Typing letters",
+     "Drawing pictures",
+     "Editing videos",
+     "The OS manages memory, processes, files, devices and security."
+    ],
+    [
+     "Preparing a storage device to store data by creating a file system is called…",
+     "Formatting",
+     "Defragmenting",
+     "Booting",
+     "Compressing",
+     "Formatting erases data and sets up a file system."
+    ],
+    [
+     "Rearranging scattered parts of files on a hard disk to speed up access is…",
+     "Defragmentation",
+     "Formatting",
+     "Booting",
+     "Backup",
+     "Defragmentation stores file parts together."
+    ],
+    [
+     "Which program loads the operating system from secondary storage into RAM?",
+     "Bootstrap Loader",
+     "Device driver",
+     "Compiler",
+     "Screen saver",
+     "The BIOS runs the Bootstrap Loader in the boot sector; it loads the OS into RAM and hands over control."
+    ],
+    [
+     "What is the maximum file size in the FAT32 file system?",
+     "4 GB",
+     "2 GB",
+     "16 TB",
+     "128 MB",
+     "FAT16 = 2 GB, FAT32 = 4 GB, NTFS = 16 TB."
+    ],
+    [
+     "Which file system provides file security and is the default for Windows?",
+     "NTFS",
+     "FAT16",
+     "FAT32",
+     "CDFS",
+     "NTFS supports file security (permissions) and files up to 16 TB. FAT16/FAT32 have no file security."
+    ],
+    [
+     "Which storage uses SEQUENTIAL access (data read in order from the beginning)?",
+     "Magnetic tape",
+     "Hard disk",
+     "SSD",
+     "RAM",
+     "In sequential access you must go through data in order – e.g. magnetic tape. HDD, SSD, RAM and CD/DVD use random access."
+    ],
+    [
+     "Device drivers are…",
+     "Programs that let the OS communicate with hardware",
+     "Hardware parts",
+     "Viruses",
+     "Games",
+     "Drivers are needed for printers, graphics cards etc."
+    ],
+    [
+     "Which OS is used in most smartphones?",
+     "Android",
+     "Windows XP",
+     "MS-DOS",
+     "Ubuntu Server",
+     "Android is the most common mobile OS."
+    ]
+   ]
+  },
+  {
+   "id": "g10l6",
+   "emoji": "📄",
+   "title": "Word Processing",
+   "questions": [
+    [
+     "Which feature sets paper size, margins and orientation?",
+     "Page Setup",
+     "Mail Merge",
+     "Thesaurus",
+     "Find",
+     "Page Setup controls the layout of pages."
+    ],
+    [
+     "Portrait and Landscape are two types of page…",
+     "Orientation",
+     "Margin",
+     "Font",
+     "Spacing",
+     "Landscape pages are wider than they are tall."
+    ],
+    [
+     "Which shortcut selects ALL text in a document?",
+     "Ctrl + A",
+     "Ctrl + S",
+     "Ctrl + C",
+     "Ctrl + Z",
+     "A = All."
+    ],
+    [
+     "Which shortcut copies selected text?",
+     "Ctrl + C",
+     "Ctrl + V",
+     "Ctrl + X",
+     "Ctrl + P",
+     "C = Copy."
+    ],
+    [
+     "Which shortcut pastes text?",
+     "Ctrl + V",
+     "Ctrl + C",
+     "Ctrl + B",
+     "Ctrl + U",
+     "V is next to C on the keyboard."
+    ],
+    [
+     "Which shortcut cuts selected text?",
+     "Ctrl + X",
+     "Ctrl + C",
+     "Ctrl + V",
+     "Ctrl + A",
+     "X looks like scissors."
+    ],
+    [
+     "Which shortcut undoes the last action?",
+     "Ctrl + Z",
+     "Ctrl + Y",
+     "Ctrl + U",
+     "Ctrl + I",
+     "Ctrl + Y redoes."
+    ],
+    [
+     "Which shortcut underlines text?",
+     "Ctrl + U",
+     "Ctrl + I",
+     "Ctrl + B",
+     "Ctrl + L",
+     "U = Underline."
+    ],
+    [
+     "Text that appears at the TOP of every page is a…",
+     "Header",
+     "Footer",
+     "Footnote",
+     "Margin",
+     "Footers appear at the bottom."
+    ],
+    [
+     "Text that appears at the BOTTOM of every page is a…",
+     "Footer",
+     "Header",
+     "Title",
+     "Column",
+     "Page numbers are often in the footer."
+    ],
+    [
+     "Which feature finds synonyms (words with similar meaning)?",
+     "Thesaurus",
+     "Spell check",
+     "Mail Merge",
+     "Find",
+     "Thesaurus suggests alternative words."
+    ],
+    [
+     "Which feature replaces a word everywhere in the document at once?",
+     "Find and Replace",
+     "Thesaurus",
+     "Page Setup",
+     "Header",
+     "Ctrl + H opens Replace in Word."
+    ],
+    [
+     "Which feature creates personalised letters for many people from one template and a data list?",
+     "Mail Merge",
+     "Thesaurus",
+     "Page Setup",
+     "Columns",
+     "Mail Merge combines a main document with a data source."
+    ],
+    [
+     "In Mail Merge, the list of names and addresses is called the…",
+     "Data source",
+     "Main document",
+     "Header",
+     "Template",
+     "The main document holds the letter; the data source holds recipients."
+    ],
+    [
+     "Which feature splits text into newspaper-style columns?",
+     "Columns",
+     "Tables",
+     "Bullets",
+     "Borders",
+     "Columns are used in newsletters."
+    ],
+    [
+     "The space between the text and the edge of the paper is the…",
+     "Margin",
+     "Indent",
+     "Tab",
+     "Gutter only",
+     "Margins are set in Page Setup."
+    ],
+    [
+     "Which feature moves a paragraph inward from the margin?",
+     "Indentation",
+     "Orientation",
+     "Header",
+     "Shading",
+     "Indents can be first-line, hanging, left or right."
+    ],
+    [
+     "In Microsoft Word 2019, the top-most bar of the window that shows the document name is the…",
+     "Title bar",
+     "Status bar",
+     "Ribbon",
+     "Scroll bar",
+     "The Title Bar is the top-most bar; the Status Bar is at the bottom and shows page/word count."
+    ],
+    [
+     "Which feature inserts special characters like © or Ω?",
+     "Symbol",
+     "WordArt",
+     "Bullets",
+     "Header",
+     "Insert → Symbol."
+    ],
+    [
+     "Which feature shows how the document will look when printed?",
+     "Print Preview",
+     "Mail Merge",
+     "Thesaurus",
+     "Spell Check",
+     "Always preview before printing."
+    ]
+   ]
+  },
+  {
+   "id": "g10l7",
+   "emoji": "🧮",
+   "title": "Electronic Spreadsheet",
+   "questions": [
+    [
+     "Which tool temporarily HIDES rows that do not match a condition, without deleting them?",
+     "Filter",
+     "Sort",
+     "Delete Row",
+     "Merge Cells",
+     "Filtering shows only the rows that meet your criteria and hides the rest temporarily."
+    ],
+    [
+     "The cell currently selected is called the…",
+     "Active cell",
+     "Range",
+     "Label",
+     "Chart",
+     "The active cell has a dark border."
+    ],
+    [
+     "Which formula adds the values in A1 and B1?",
+     "=A1+B1",
+     "A1+B1",
+     "=A1&B1",
+     "SUM A1 B1",
+     "Formulas begin with =."
+    ],
+    [
+     "What is the result of =10+5*2?",
+     "20",
+     "30",
+     "25",
+     "17",
+     "Multiplication is done first: 5×2=10, then 10+10=20."
+    ],
+    [
+     "What is the result of =ROUND(456, -2)?",
+     "500",
+     "460",
+     "456",
+     "400",
+     "-2 rounds to the nearest 100. The digit after the hundreds place is 5, so it rounds up to 500."
+    ],
+    [
+     "What is the result of =2^3?",
+     "8",
+     "6",
+     "5",
+     "9",
+     "^ means power: 2³ = 8."
+    ],
+    [
+     "Which function counts the number of cells that contain numbers?",
+     "COUNT",
+     "SUM",
+     "MAX",
+     "AVERAGE",
+     "=COUNT(A1:A10)"
+    ],
+    [
+     "If A1=4, A2=8, A3=6, what is =MAX(A1:A3)?",
+     "8",
+     "4",
+     "6",
+     "18",
+     "MAX returns the largest value."
+    ],
+    [
+     "If A1=4, A2=8, A3=6, what is =MIN(A1:A3)?",
+     "4",
+     "8",
+     "6",
+     "18",
+     "MIN returns the smallest value."
+    ],
+    [
+     "The small square at the bottom-right of a selected cell used to copy formulas is the…",
+     "Fill handle",
+     "Name box",
+     "Formula bar",
+     "Scroll bar",
+     "Drag the fill handle to copy formulas."
+    ],
+    [
+     "When =A1+B1 in C1 is copied to C2 it becomes =A2+B2. This is a…",
+     "Relative cell reference",
+     "Absolute cell reference",
+     "Mixed reference",
+     "Circular reference",
+     "Relative references change when copied."
+    ],
+    [
+     "Which is an ABSOLUTE cell reference?",
+     "$A$1",
+     "A1",
+     "A$1",
+     "$A1",
+     "$ fixes both the column and the row."
+    ],
+    [
+     "In $A1, what is fixed?",
+     "The column only",
+     "The row only",
+     "Both",
+     "Neither",
+     "This is a column-absolute (mixed) reference."
+    ],
+    [
+     "In =RANK(A2, $A$2:$A$11), the order is left blank. Rank 1 goes to the…",
+     "Largest value (descending order)",
+     "Smallest value",
+     "First cell",
+     "Last cell",
+     "Order 0 or blank = descending (largest is 1st). Order 1 = ascending (smallest is 1st)."
+    ],
+    [
+     "Which function counts all NON-EMPTY cells (numbers and text)?",
+     "COUNTA",
+     "COUNT",
+     "SUM",
+     "MAX",
+     "COUNT counts only cells with numbers. COUNTA counts every non-empty cell."
+    ],
+    [
+     "What is the result of =ROUND(2.15, 1)?",
+     "2.2",
+     "2.1",
+     "2.15",
+     "2",
+     "Rounding to 1 decimal place: the next digit is 5, so 2.15 rounds up to 2.2."
+    ],
+    [
+     "Which chart is best to show changes over time (trends)?",
+     "Line chart",
+     "Pie chart",
+     "Doughnut chart",
+     "Scatter only",
+     "Line charts show trends."
+    ],
+    [
+     "Sorting marks from the LOWEST to the HIGHEST is…",
+     "Ascending order (A to Z)",
+     "Descending order (Z to A)",
+     "Filtering",
+     "Ranking",
+     "Ascending = smallest to largest. Descending = largest to smallest."
+    ],
+    [
+     "If B2 = 8, what does =IF(B2>10, \"Pass\", \"Fail\") show?",
+     "Fail",
+     "Pass",
+     "8",
+     "TRUE",
+     "8 > 10 is false, so the second value \"Fail\" is returned. Text results must be inside double quotes."
+    ],
+    [
+     "How many cells are in the range B2:D4?",
+     "9",
+     "6",
+     "12",
+     "8",
+     "3 columns × 3 rows = 9 cells."
+    ]
+   ]
+  },
+  {
+   "id": "g10l8",
+   "emoji": "🎤",
+   "title": "Electronic Presentations",
+   "questions": [
+    [
+     "Which is a characteristic of a good presentation?",
+     "Few words per slide with clear points",
+     "Lots of text on every slide",
+     "Many different fonts on one slide",
+     "Very small font size",
+     "Keep slides simple and readable."
+    ],
+    [
+     "Which is free presentation software?",
+     "LibreOffice Impress",
+     "Microsoft PowerPoint",
+     "Apple Keynote (paid)",
+     "Prezi Pro",
+     "Impress is part of LibreOffice."
+    ],
+    [
+     "Which view is used to edit slides one at a time?",
+     "Normal view",
+     "Slide sorter view",
+     "Slide show view",
+     "Reading view",
+     "Normal view shows the slide pane and editing area."
+    ],
+    [
+     "Which view shows thumbnails of all slides to rearrange them?",
+     "Slide sorter view",
+     "Normal view",
+     "Notes page view",
+     "Outline only",
+     "Slide sorter makes reordering easy."
+    ],
+    [
+     "Which view runs the presentation in full screen?",
+     "Slide show view",
+     "Normal view",
+     "Slide sorter view",
+     "Outline view",
+     "Press F5 to start the slide show."
+    ],
+    [
+     "Which key usually starts the slide show from the first slide?",
+     "F5",
+     "F1",
+     "F12",
+     "Esc",
+     "Shift+F5 starts from the current slide."
+    ],
+    [
+     "Effects applied to text or objects INSIDE a slide are called…",
+     "Custom animations",
+     "Slide transitions",
+     "Templates",
+     "Layouts",
+     "Animations move objects within a slide."
+    ],
+    [
+     "Effects when moving from one slide to the next are…",
+     "Slide transitions",
+     "Custom animations",
+     "Hyperlinks",
+     "Masters",
+     "Transitions happen between slides."
+    ],
+    [
+     "Which feature applies the same design (logo, font) to all slides?",
+     "Slide master",
+     "Slide sorter",
+     "Hyperlink",
+     "Notes",
+     "Changes on the slide master apply to all slides."
+    ],
+    [
+     "Notes for the presenter that the audience doesn't see are…",
+     "Speaker notes",
+     "Handouts",
+     "Footers",
+     "Comments",
+     "Speaker notes help the presenter remember points."
+    ],
+    [
+     "Which projector shows writing or printed material on transparent sheets?",
+     "Overhead Projector (OHP)",
+     "Multimedia projector",
+     "Slide projector",
+     "3D printer",
+     "OHP uses transparent sheets, slide projectors use photo slides, multimedia projectors show from a computer or flash memory."
+    ],
+    [
+     "Which file extension is used by PowerPoint presentations?",
+     ".pptx",
+     ".docx",
+     ".xlsx",
+     ".accdb",
+     "PowerPoint 2007 and later use .pptx."
+    ],
+    [
+     "Which file extension is used by LibreOffice Impress?",
+     ".odp",
+     ".ods",
+     ".odt",
+     ".odb",
+     "ODP = OpenDocument Presentation."
+    ],
+    [
+     "Which slide size is called Widescreen?",
+     "16:9",
+     "4:3",
+     "1:1",
+     "A4",
+     "The two main slide sizes are Standard (4:3) and Widescreen (16:9)."
+    ],
+    [
+     "Which colour combination is easiest to read?",
+     "Dark text on a light background",
+     "Yellow text on white",
+     "Light grey on white",
+     "Red text on green",
+     "High contrast improves readability."
+    ],
+    [
+     "Which is a good practice for presentation fonts?",
+     "Use a large, clear font",
+     "Use tiny fonts",
+     "Use many fonts per slide",
+     "Use only decorative fonts",
+     "Text should be readable from the back of the room."
+    ],
+    [
+     "Which of these is an AI tool used to create presentations?",
+     "Gamma",
+     "Notepad",
+     "Paint",
+     "Calculator",
+     "AI tools such as Gamma, Slides AI and Beautiful.ai can create presentations."
+    ],
+    [
+     "A pre-arranged set of placeholders on a slide is a…",
+     "Slide layout",
+     "Transition",
+     "Template file only",
+     "Handout",
+     "Layouts include Title Slide, Title and Content etc."
+    ],
+    [
+     "Pre-designed backgrounds, colours and fonts for a whole presentation are…",
+     "Design themes / templates",
+     "Transitions",
+     "Speaker notes",
+     "Handouts",
+     "Themes give a consistent look."
+    ],
+    [
+     "Which is an advantage of an electronic presentation?",
+     "It can be shared easily by email, cloud or an LMS",
+     "It cannot be shown on a projector",
+     "It must always be printed",
+     "It can only be viewed on one computer",
+     "E-presentations are easy to share via email, cloud computing or learning management systems."
+    ]
+   ]
+  },
+  {
+   "id": "g10l9",
+   "emoji": "🗄️",
+   "title": "Database",
+   "questions": [
+    [
+     "What is a database?",
+     "An organized collection of related data",
+     "A single file of pictures",
+     "A word document",
+     "A type of computer",
+     "Databases make storing and retrieving data easy."
+    ],
+    [
+     "How can a database be protected from unauthorized access?",
+     "Using a password and encrypting the database",
+     "Printing all records",
+     "Sharing it publicly",
+     "Removing the primary key",
+     "Security: unauthorized access is controlled with passwords and encryption (plain text → cipher text)."
+    ],
+    [
+     "In a database table, a ROW is also called a…",
+     "Record",
+     "Field",
+     "Key",
+     "Query",
+     "Each record holds data about one item or person."
+    ],
+    [
+     "In a database table, a COLUMN is also called a…",
+     "Field",
+     "Record",
+     "Report",
+     "Form",
+     "Each field holds one type of data, e.g. Name."
+    ],
+    [
+     "A field that uniquely identifies each record is the…",
+     "Primary key",
+     "Foreign key",
+     "Composite field",
+     "Text field",
+     "Example: Admission number of a student."
+    ],
+    [
+     "A primary key made of TWO or more fields is a…",
+     "Composite primary key",
+     "Foreign key",
+     "Candidate field",
+     "Index",
+     "Used when one field alone isn't unique."
+    ],
+    [
+     "A field in one table that refers to the primary key of another table is a…",
+     "Foreign key",
+     "Primary key",
+     "Composite key",
+     "Main key",
+     "Foreign keys create relationships between tables."
+    ],
+    [
+     "Which is a Database Management System (DBMS)?",
+     "Microsoft Access",
+     "Microsoft Word",
+     "Paint",
+     "Notepad",
+     "Access, LibreOffice Base and MySQL are DBMSs."
+    ],
+    [
+     "A collection of data that is NOT logically organized (e.g. data in a word document) is a…",
+     "Data set",
+     "Database",
+     "Primary key",
+     "Query",
+     "A database is logically organized (e.g. telephone directory); a data set is not."
+    ],
+    [
+     "One student has one admission number record. This is a…",
+     "One-to-one relationship",
+     "One-to-many relationship",
+     "Many-to-many relationship",
+     "No relationship",
+     "Each record matches exactly one record."
+    ],
+    [
+     "One class has many students. This is a…",
+     "One-to-many relationship",
+     "One-to-one relationship",
+     "Many-to-many relationship",
+     "No relationship",
+     "One record links to many records."
+    ],
+    [
+     "To create a many-to-many relationship between two tables, you must…",
+     "Create a new table containing both primary keys as foreign keys",
+     "Delete one of the tables",
+     "Use the same primary key in both tables",
+     "Merge all fields into one table",
+     "A new (junction) table is created; the primary keys of both tables go into it as foreign keys."
+    ],
+    [
+     "Which database object is used to enter and view data easily?",
+     "Form",
+     "Query",
+     "Report",
+     "Table design",
+     "Forms provide a user-friendly interface."
+    ],
+    [
+     "Which database object retrieves specific information using conditions?",
+     "Query",
+     "Form",
+     "Report",
+     "Macro",
+     "Example: find students with marks above 75."
+    ],
+    [
+     "Which database object presents information in a printable format?",
+     "Report",
+     "Form",
+     "Query",
+     "Table",
+     "Reports summarize and format data for printing."
+    ],
+    [
+     "When the same data has DIFFERENT values in different tables, it is called…",
+     "Data inconsistency",
+     "Data redundancy",
+     "Data security",
+     "Data integrity",
+     "E.g. a name updated only in the admission table but not in the library table – this inconsistency must be eliminated."
+    ],
+    [
+     "Repeating the same data unnecessarily in many places is called…",
+     "Data redundancy",
+     "Data integrity",
+     "Data security",
+     "Data validation",
+     "Databases reduce redundancy."
+    ],
+    [
+     "The number of RECORDS in a table is called its…",
+     "Cardinality",
+     "Degree",
+     "Primary key",
+     "Data type",
+     "Degree = number of fields (columns). Cardinality = number of records (rows)."
+    ],
+    [
+     "A table has 5 fields and 3 records. What is its DEGREE?",
+     "5",
+     "3",
+     "8",
+     "15",
+     "Degree is the number of fields = 5. Its cardinality (records) is 3."
+    ],
+    [
+     "Which is an example of a manual database?",
+     "A telephone directory book",
+     "MS Access",
+     "MySQL",
+     "Oracle",
+     "Manual databases are paper-based."
+    ]
+   ]
+  }
+ ]
+}
