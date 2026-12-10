@@ -91,7 +91,7 @@ export default function TeacherTab({ s, onBack, botOn }) {
         <YouTubeCard s={s} />
         <a className="card row mt12 press" href={BRAND.website} target="_blank" rel="noopener noreferrer" style={{ textDecoration: "none" }}>
           <span style={{ fontSize: 26 }}>🌐</span>
-          <span className="grow" style={{ fontWeight: 800 }}>hasithalakshan.lk</span>
+          <span className="grow" style={{ fontWeight: 800 }}>hasithalakshan.com</span>
           <span>↗</span>
         </a>
 

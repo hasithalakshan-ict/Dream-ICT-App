@@ -5,7 +5,7 @@ export const BRAND = {
   teacher: "Hasitha Lakshan",
   teacherSi: "හසිත ලක්ෂාන්",
   slogan: "සිහින වලට ICT",
-  website: "https://hasithalakshan.lk",
+  website: "https://hasithalakshan.com",
   youtube: "https://www.youtube.com/@hasithalakshan-ict",
   youtubeHandle: "@hasithalakshan-ict",
   qualifications: [

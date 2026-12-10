@@ -34,7 +34,7 @@ vercel --prod   # publish
 ```
 
 ### Use your own domain (optional)
-Vercel → Project → **Settings → Domains** → add e.g. `app.hasithalakshan.lk`, then add the DNS record Vercel shows at your domain provider.
+Vercel → Project → **Settings → Domains** → add e.g. `app.hasithalakshan.com`, then add the DNS record Vercel shows at your domain provider.
 
 > Vercel's free **Hobby** plan is meant for personal, non-commercial projects. If the app becomes part of paid classes, look at Vercel's Pro plan, or deploy the same `dist` folder free on Netlify or Cloudflare Pages.
 
